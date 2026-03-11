@@ -57,36 +57,9 @@ Netflix hosts thousands of titles across movies and TV shows spanning multiple c
 netflix-streaming-analysis/
 │
 ├── Netflix_Streaming_Analysis.ipynb   # Main Jupyter Notebook with EDA
-├── NetFlix.csv                         # Source dataset (not included — add your own)
-└── README.md                           # Project documentation
+├── NetFlix.csv                        # Source dataset 
+└── Netflix_Project_Doc                # Project documentation
 ```
-
-> ⚠️ The raw dataset (`NetFlix.csv`) is not included in this repository. You can use the Netflix Movies and TV Shows dataset available on [Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows). Key columns used: `title`, `type`, `country`, `date_added`, `rating`, `duration`, `genres`, `show_id`.
-
----
-
-## 🚀 How to Run
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/netflix-streaming-analysis.git
-   cd netflix-streaming-analysis
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install pandas numpy matplotlib seaborn plotly
-   ```
-
-3. **Add the dataset**  
-   Place `NetFlix.csv` in the root directory (or update the file path in the notebook).
-
-4. **Launch the notebook**
-   ```bash
-   jupyter notebook Netflix_Streaming_Analysis.ipynb
-   ```
-
----
 
 ## 💡 Key Insights
 
@@ -101,11 +74,18 @@ netflix-streaming-analysis/
 
 ---
 
-## 🙋 About
+## 🙋‍♀️ About Me
 
-This project was built as part of a data analytics learning journey, focusing on real-world EDA workflows — from raw data ingestion and cleaning to multi-dimensional visual storytelling.
+**Vaishnavi** — Data & Analytics professional with 2+ years of experience in large-scale 
+data validation, quality management, and ETL pipeline support for platforms processing 
+500M+ daily records. Skilled in SQL, data anomaly detection, cross-system validation, 
+and root cause analysis — with a track record of improving data accuracy by up to 80%.
 
-Feel free to fork, explore, or raise issues!
+These projects reflect my interest in going beyond pipeline work and using Python-based 
+EDA to turn raw data into visual, business-ready insights.
+
+Let's connect → [linkedin.com/in/vaishnavi0303](https://www.linkedin.com/in/vaishnavi0303)
+
 
 ---
 
